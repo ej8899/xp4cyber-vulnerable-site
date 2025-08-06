@@ -1,0 +1,7 @@
+<IfModule mod_headers.c>
+  # No Content-Security-Policy header
+  # Weak X-Frame-Options
+  Header set X-Frame-Options "ALLOWALL"
+  Header unset Content-Security-Policy
+  Header set X-Powered-By "PHP/5.4.0"
+</IfModule>

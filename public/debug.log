@@ -1,0 +1,10 @@
+[2025-07-01 14:05:32] ERROR: Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+Stack trace:
+#0 /var/www/html/lib/db.php(15): PDO->__construct()
+#1 /var/www/html/index.php(42): connectToDatabase()
+#2 {main}
+  thrown in /var/www/html/lib/db.php on line 15
+
+[2025-07-01 14:05:33] DEBUG: Environment: production
+[2025-07-01 14:05:34] DEBUG: DB_USER=root
+[2025-07-01 14:05:34] DEBUG: DB_PASS=admin123
